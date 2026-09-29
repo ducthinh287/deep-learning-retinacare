@@ -1,0 +1,49 @@
+﻿# ==========================================================
+# GITHUB FILE SIZE WARNING (QUAN TRONG):
+# File model zip nang 537MB vuot qua gioi han 100MB cua GitHub!
+# Bat buoc phai ignore file zip nay de khong bi loi git push.
+# ==========================================================
+*.zip
+*.pth
+*.pt
+*.onnx
+*.bin
+Models/*.zip
+vgg16_custom_model_diabetic_retinopathy.zip
+
+# Visual Studio & .NET Build Artifacts
+[Bb]in/
+[Oo]bj/
+*.suo
+*.user
+*.userosct
+*.sln.docstates
+.vs/
+*.nupkg
+*.dll
+*.exe
+*.pdb
+
+# Python Cache & Virtual Environments
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.env
+venv/
+.venv/
+env/
+ENV/
+
+# Database files
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+
+# Windows OS Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.BIN/
